@@ -7,7 +7,8 @@
       "Bash(cd \"C:/Users/avon/Workspace/Learning/react-vite-learn\" && bun add clsx tailwind-merge)",
       "Bash(cd \"C:/Users/avon/Workspace/Learning/react-vite-learn\" && bun add -d shadcn@latest)",
       "Bash(cd \"C:/Users/avon/Workspace/Learning/react-vite-learn\" && bunx shadcn@latest init --yes)",
-      "Bash(cd \"C:/Users/avon/Workspace/Learning/react-vite-learn\" && bunx shadcn@latest init --yes --defaults)"
+      "Bash(cd \"C:/Users/avon/Workspace/Learning/react-vite-learn\" && bunx shadcn@latest init --yes --defaults)",
+      "Bash(cd \"C:/Users/avon/Workspace/Learning/react-vite-learn\" && bun run build)"
     ]
   }
 }
