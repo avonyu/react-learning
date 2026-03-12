@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__query-docs",
+      "Bash(cd \"C:/Users/avon/Workspace/Learning/react-vite-learn\" && bun add tailwindcss @tailwindcss/vite)",
+      "Bash(cd \"C:/Users/avon/Workspace/Learning/react-vite-learn\" && bun add clsx tailwind-merge)",
+      "Bash(cd \"C:/Users/avon/Workspace/Learning/react-vite-learn\" && bun add -d shadcn@latest)",
+      "Bash(cd \"C:/Users/avon/Workspace/Learning/react-vite-learn\" && bunx shadcn@latest init --yes)",
+      "Bash(cd \"C:/Users/avon/Workspace/Learning/react-vite-learn\" && bunx shadcn@latest init --yes --defaults)"
+    ]
+  }
+}
